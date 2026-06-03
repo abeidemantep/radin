@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python — IT Nusa Educational Institute</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">&#9670;</span>
+        <div>
+          <span class="logo-title">IT Nusa</span>
+          <span class="logo-sub">Educational Institute</span>
+        </div>
+      </div>
+      <p class="header-tagline">Learn. Build. Innovate.</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="python.html" class="active">Python</a></li>
+      <li><a href="java.html">Java</a></li>
+      <li><a href="cpp.html">C++</a></li>
+      <li><a href="javascript.html">JavaScript</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <h1>🐍 Tutorial Python</h1>
+      <p>
+        Python adalah bahasa pemrograman tingkat tinggi yang mudah dipelajari,
+        serbaguna, dan banyak digunakan di bidang web, data science, hingga kecerdasan buatan.
+      </p>
+    </section>
+
+    <section class="tutorial">
+
+      <!-- ==================== BAB 1 ==================== -->
+      <h2>1. Pengertian Python</h2>
+      <p>
+        Python diciptakan oleh <strong>Guido van Rossum</strong> dan pertama kali dirilis pada tahun 1991.
+        Sintaksnya yang bersih dan mudah dibaca menjadikannya pilihan utama untuk pemula
+        maupun developer profesional.
+      </p>
+      <div class="note">
+        💡 Python menggunakan <em>indentasi</em> (spasi/tab) sebagai pengganti kurung kurawal <code>{}</code> untuk mendefinisikan blok kode.
+      </div>
+
+      <!-- ==================== BAB 2 ==================== -->
+      <h2>2. Output & Variabel</h2>
+      <p>
+        Fungsi <code>print()</code> digunakan untuk menampilkan output ke layar.
+        Variabel di Python tidak perlu dideklarasikan tipenya secara eksplisit.
+      </p>
+      <pre><code># Menampilkan teks ke layar
+print("Hello, World!")
+
+# Deklarasi variabel
+nama   = "Budi"
+usia   = 17
+nilai  = 95.5
+lulus  = True
+
+print("Nama  :", nama)
+print("Usia  :", usia)
+print("Nilai :", nilai)
+print("Lulus :", lulus)</code></pre>
+
+      <!-- ==================== BAB 3 ==================== -->
+      <h2>3. Tipe Data</h2>
+      <p>Python memiliki beberapa tipe data dasar yang sering digunakan:</p>
+      <pre><code># String (teks)
+kota = "Jakarta"
+
+# Integer (bilangan bulat)
+tahun = 2026
+
+# Float (bilangan desimal)
+pi = 3.14159
+
+# Boolean (benar/salah)
+aktif = True
+
+# Cek tipe data dengan type()
+print(type(kota))    # &lt;class 'str'&gt;
+print(type(tahun))   # &lt;class 'int'&gt;
+print(type(pi))      # &lt;class 'float'&gt;</code></pre>
+
+      <!-- ==================== BAB 4 ==================== -->
+      <h2>4. Input dari Pengguna</h2>
+      <p>
+        Gunakan fungsi <code>input()</code> untuk menerima data dari pengguna.
+        Hasil <code>input()</code> selalu bertipe <strong>string</strong>, jadi konversi jika perlu.
+      </p>
+      <pre><code># Input nama dan usia
+nama = input("Masukkan nama kamu: ")
+usia = int(input("Masukkan usia kamu: "))
+
+print("Halo,", nama + "!")
+print("Kamu berusia", usia, "tahun.")</code></pre>
+      <div class="note">
+        ⚠️ Gunakan <code>int()</code> atau <code>float()</code> untuk mengkonversi input angka agar bisa dihitung.
+      </div>
+
+      <!-- ==================== BAB 5 ==================== -->
+      <h2>5. Kondisi (if / elif / else)</h2>
+      <p>Percabangan digunakan untuk menjalankan blok kode berdasarkan kondisi tertentu.</p>
+      <pre><code>nilai = int(input("Masukkan nilai ujian: "))
+
+if nilai >= 90:
+    print("Grade: A — Sangat Baik")
+elif nilai >= 75:
+    print("Grade: B — Baik")
+elif nilai >= 60:
+    print("Grade: C — Cukup")
+else:
+    print("Grade: D — Perlu Perbaikan")</code></pre>
+
+      <!-- ==================== BAB 6 ==================== -->
+      <h2>6. Perulangan (for & while)</h2>
+      <h3>6.1 For Loop</h3>
+      <p>Digunakan untuk mengulang sejumlah iterasi yang sudah diketahui.</p>
+      <pre><code># Mencetak angka 1 sampai 5
+for i in range(1, 6):
+    print("Angka ke-" + str(i) + " :", i)
+
+# Iterasi list
+buah = ["Apel", "Mangga", "Jeruk"]
+for item in buah:
+    print("Buah:", item)</code></pre>
+
+      <h3>6.2 While Loop</h3>
+      <p>Digunakan selama kondisi bernilai <code>True</code>.</p>
+      <pre><code>hitung = 1
+
+while hitung <= 5:
+    print("Hitungan:", hitung)
+    hitung += 1
+
+print("Selesai!")</code></pre>
+
+      <!-- ==================== BAB 7 ==================== -->
+      <h2>7. Fungsi (def)</h2>
+      <p>
+        Fungsi memungkinkan kamu menulis blok kode yang bisa dipanggil berulang kali
+        tanpa harus menulis ulang.
+      </p>
+      <pre><code># Mendefinisikan fungsi
+def sapa(nama):
+    print("Halo,", nama + "! Selamat datang.")
+
+def hitung_luas(panjang, lebar):
+    luas = panjang * lebar
+    return luas
+
+# Memanggil fungsi
+sapa("Dun")
+
+hasil = hitung_luas(10, 5)
+print("Luas persegi panjang:", hasil, "cm²")</code></pre>
+
+      <!-- ==================== BAB 8 ==================== -->
+      <h2>8. List & Dictionary</h2>
+      <h3>8.1 List</h3>
+      <pre><code># List: kumpulan data berurutan
+siswa = ["Andi", "Budi", "Citra", "Dun"]
+
+print(siswa[0])         # Andi (index mulai dari 0)
+print(len(siswa))       # 4 (jumlah elemen)
+
+siswa.append("Fairus")  # Menambah elemen
+print(siswa)</code></pre>
+
+      <h3>8.2 Dictionary</h3>
+      <pre><code># Dictionary: pasangan key-value
+profil = {
+    "nama"  : "Dun",
+    "usia"  : 17,
+    "jurusan": "RPL"
+}
+
+print(profil["nama"])    # Dun
+print(profil["jurusan"]) # RPL
+
+# Menambah / mengubah data
+profil["sekolah"] = "SMK Nusa"
+print(profil)</code></pre>
+
+      <div class="note">
+        📌 <strong>Ringkasan:</strong> Python adalah bahasa yang powerful namun ramah pemula.
+        Kuasai dasar-dasar di atas sebelum melanjutkan ke OOP, modul, dan library seperti NumPy atau Flask.
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 || Nama Lengkap Kamu || UKK LEVEL II || Rekayasa Perangkat Lunak</p>
+  </footer>
+
+</body>
+</html>
