@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Java — IT Nusa Educational Institute</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">&#9670;</span>
+        <div>
+          <span class="logo-title">IT Nusa</span>
+          <span class="logo-sub">Educational Institute</span>
+        </div>
+      </div>
+      <p class="header-tagline">Learn. Build. Innovate.</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="python.html">Python</a></li>
+      <li><a href="java.html" class="active">Java</a></li>
+      <li><a href="cpp.html">C++</a></li>
+      <li><a href="javascript.html">JavaScript</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <h1>☕ Tutorial Java</h1>
+      <p>
+        Java adalah bahasa pemrograman berorientasi objek yang kuat, portabel, dan banyak
+        digunakan di industri enterprise, Android, hingga sistem backend skala besar.
+      </p>
+    </section>
+
+    <section class="tutorial">
+
+      <h2>1. Pengertian Java</h2>
+      <p>
+        Java dikembangkan oleh <strong>James Gosling</strong> di Sun Microsystems dan dirilis tahun 1995.
+        Prinsip utamanya: <em>"Write Once, Run Anywhere"</em> — kode Java bisa berjalan di sistem operasi manapun
+        selama ada <strong>JVM (Java Virtual Machine)</strong>.
+      </p>
+      <div class="note">
+        💡 Java bersifat <strong>strongly typed</strong> — setiap variabel wajib dideklarasikan tipe datanya secara eksplisit.
+      </div>
+
+      <h2>2. Struktur Program Java</h2>
+      <p>Setiap program Java wajib memiliki struktur dasar berikut:</p>
+      <pre><code>public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}</code></pre>
+      <div class="note">
+        ⚠️ Nama file harus sama persis dengan nama class. Contoh: class <code>HelloWorld</code> → file <code>HelloWorld.java</code>
+      </div>
+
+      <h2>3. Tipe Data & Variabel</h2>
+      <p>Java memiliki tipe data primitif dan non-primitif:</p>
+      <pre><code>public class TipeData {
+    public static void main(String[] args) {
+        // Tipe data primitif
+        int    usia   = 17;
+        double nilai  = 95.5;
+        char   grade  = 'A';
+        boolean lulus = true;
+
+        // Tipe data non-primitif
+        String nama = "Budi";
+
+        System.out.println("Nama  : " + nama);
+        System.out.println("Usia  : " + usia);
+        System.out.println("Nilai : " + nilai);
+        System.out.println("Grade : " + grade);
+        System.out.println("Lulus : " + lulus);
+    }
+}</code></pre>
+
+      <h2>4. Input dari Pengguna</h2>
+      <p>Gunakan class <code>Scanner</code> dari package <code>java.util</code> untuk menerima input:</p>
+      <pre><code>import java.util.Scanner;
+
+public class InputUser {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Masukkan nama : ");
+        String nama = sc.nextLine();
+
+        System.out.print("Masukkan usia : ");
+        int usia = sc.nextInt();
+
+        System.out.println("Halo, " + nama + "!");
+        System.out.println("Usia kamu: " + usia + " tahun.");
+
+        sc.close();
+    }
+}</code></pre>
+
+      <h2>5. Kondisi (if / else if / else)</h2>
+      <pre><code>import java.util.Scanner;
+
+public class Kondisi {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Masukkan nilai: ");
+        int nilai = sc.nextInt();
+
+        if (nilai >= 90) {
+            System.out.println("Grade: A — Sangat Baik");
+        } else if (nilai >= 75) {
+            System.out.println("Grade: B — Baik");
+        } else if (nilai >= 60) {
+            System.out.println("Grade: C — Cukup");
+        } else {
+            System.out.println("Grade: D — Perlu Perbaikan");
+        }
+        sc.close();
+    }
+}</code></pre>
+
+      <h2>6. Perulangan (for & while)</h2>
+      <h3>6.1 For Loop</h3>
+      <pre><code>public class ForLoop {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 5; i++) {
+            System.out.println("Angka ke-" + i + " : " + i);
+        }
+    }
+}</code></pre>
+
+      <h3>6.2 While Loop</h3>
+      <pre><code>public class WhileLoop {
+    public static void main(String[] args) {
+        int hitung = 1;
+        while (hitung <= 5) {
+            System.out.println("Hitungan: " + hitung);
+            hitung++;
+        }
+        System.out.println("Selesai!");
+    }
+}</code></pre>
+
+      <h2>7. Method (Fungsi)</h2>
+      <p>Method di Java dideklarasikan di dalam class dan harus ditentukan tipe return-nya:</p>
+      <pre><code>public class Fungsi {
+
+    // Method tanpa return value
+    static void sapa(String nama) {
+        System.out.println("Halo, " + nama + "!");
+    }
+
+    // Method dengan return value
+    static int hitungLuas(int panjang, int lebar) {
+        return panjang * lebar;
+    }
+
+    public static void main(String[] args) {
+        sapa("Dun");
+
+        int luas = hitungLuas(10, 5);
+        System.out.println("Luas: " + luas + " cm²");
+    }
+}</code></pre>
+
+      <h2>8. Array</h2>
+      <pre><code>public class ContohArray {
+    public static void main(String[] args) {
+        // Deklarasi array
+        String[] siswa = {"Andi", "Budi", "Citra", "Dun"};
+
+        // Akses elemen
+        System.out.println("Siswa pertama: " + siswa[0]);
+        System.out.println("Jumlah siswa : " + siswa.length);
+
+        // Iterasi array dengan for-each
+        for (String nama : siswa) {
+            System.out.println("Nama: " + nama);
+        }
+    }
+}</code></pre>
+
+      <div class="note">
+        📌 <strong>Ringkasan:</strong> Java mengajarkan disiplin pemrograman yang baik lewat aturan tipe data dan struktur class yang ketat. Kuasai dasar ini sebelum lanjut ke OOP (Class, Object, Inheritance).
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 || Nama Lengkap Kamu || UKK LEVEL II || Rekayasa Perangkat Lunak</p>
+  </footer>
+
+</body>
+</html>

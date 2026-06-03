@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — IT Nusa Educational Institute</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">&#9670;</span>
+        <div>
+          <span class="logo-title">IT Nusa</span>
+          <span class="logo-sub">Educational Institute</span>
+        </div>
+      </div>
+      <p class="header-tagline">Learn. Build. Innovate.</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="python.html">Python</a></li>
+      <li><a href="java.html">Java</a></li>
+      <li><a href="cpp.html">C++</a></li>
+      <li><a href="javascript.html">JavaScript</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <h1>Hubungi Kami</h1>
+      <p>
+        Ada pertanyaan, saran, atau masukan seputar materi tutorial?
+        Jangan ragu untuk menghubungi kami melalui informasi di bawah ini.
+      </p>
+    </section>
+
+    <section class="tutorial">
+
+      <h2>Informasi Kontak</h2>
+      <div class="note">
+        👤 <strong>Nama &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:</strong> Nama Lengkap Kamu<br>
+        📧 <strong>Email &nbsp;&nbsp;&nbsp;&nbsp;:</strong> emailkamu@gmail.com<br>
+        📱 <strong>WhatsApp :</strong> +62 8xx-xxxx-xxxx<br>
+        🏫 <strong>Sekolah &nbsp;:</strong> Nama Sekolah Kamu<br>
+        📍 <strong>Alamat &nbsp;&nbsp;:</strong> Kota, Provinsi, Indonesia
+      </div>
+
+      <h2>Formulir Pesan</h2>
+      <p>
+        Isi formulir di bawah ini untuk mengirimkan pesan langsung.
+        Kami akan merespons dalam 1x24 jam.
+      </p>
+
+      <!-- Form statis — tidak ada backend, hanya tampilan HTML -->
+      <div class="contact-form">
+
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" placeholder="Masukkan nama kamu" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Alamat Email</label>
+          <input type="email" id="email" placeholder="contoh@email.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="subjek">Subjek</label>
+          <input type="text" id="subjek" placeholder="Topik pesan kamu" />
+        </div>
+
+        <div class="form-group">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" rows="5" placeholder="Tulis pesanmu di sini..."></textarea>
+        </div>
+
+        <button class="btn-submit" onclick="alert('Pesan terkirim! Terima kasih.')">
+          Kirim Pesan
+        </button>
+
+      </div>
+
+      <h2>Ikuti Kami</h2>
+      <pre><code>GitHub   : github.com/usernamekamu
+LinkedIn : linkedin.com/in/usernamekamu
+Instagram: @usernamekamu</code></pre>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 || Nama Lengkap Kamu || UKK LEVEL II || Rekayasa Perangkat Lunak</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript — IT Nusa Educational Institute</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">&#9670;</span>
+        <div>
+          <span class="logo-title">IT Nusa</span>
+          <span class="logo-sub">Educational Institute</span>
+        </div>
+      </div>
+      <p class="header-tagline">Learn. Build. Innovate.</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="python.html">Python</a></li>
+      <li><a href="java.html">Java</a></li>
+      <li><a href="cpp.html">C++</a></li>
+      <li><a href="javascript.html" class="active">JavaScript</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <h1>✨ Tutorial JavaScript</h1>
+      <p>
+        JavaScript adalah bahasa pemrograman utama web yang berjalan langsung di browser.
+        Dengan JS, halaman web bisa menjadi interaktif, dinamis, dan responsif terhadap aksi pengguna.
+      </p>
+    </section>
+
+    <section class="tutorial">
+
+      <h2>1. Pengertian JavaScript</h2>
+      <p>
+        JavaScript (JS) diciptakan oleh <strong>Brendan Eich</strong> pada tahun 1995.
+        Awalnya hanya untuk browser, kini JS juga berjalan di server lewat <strong>Node.js</strong>.
+        JS adalah satu-satunya bahasa yang bisa berjalan native di semua browser tanpa instalasi tambahan.
+      </p>
+      <div class="note">
+        💡 JavaScript berbeda dari Java — keduanya tidak ada hubungan, hanya kesamaan nama karena alasan marketing di era 90-an.
+      </div>
+
+      <h2>2. Output & Cara Menjalankan JS</h2>
+      <p>JS bisa ditulis langsung di file HTML menggunakan tag <code>&lt;script&gt;</code>:</p>
+      <pre><code>// Menampilkan ke konsol browser (F12 → Console)
+console.log("Hello, World!");
+
+// Menampilkan pop-up
+alert("Halo dari JavaScript!");
+
+// Menulis ke halaman HTML
+document.write("Teks ini ditulis oleh JS");</code></pre>
+
+      <h2>3. Variabel (var / let / const)</h2>
+      <pre><code>// const  → nilai tidak bisa diubah (gunakan ini sebagai default)
+const nama = "Budi";
+
+// let    → nilai bisa diubah, scope terbatas di blok {}
+let usia = 17;
+usia = 18; // boleh diubah
+
+// var    → cara lama, hindari pemakaiannya
+var kota = "Jakarta";
+
+console.log(nama);  // Budi
+console.log(usia);  // 18
+console.log(kota);  // Jakarta</code></pre>
+
+      <h2>4. Tipe Data</h2>
+      <pre><code>const teks    = "Hello";          // String
+const angka   = 42;               // Number
+const desimal = 3.14;             // Number (tidak ada float terpisah)
+const benar   = true;             // Boolean
+const kosong  = null;             // Null
+let belumDiisi;                   // Undefined
+
+// Array
+const buah = ["Apel", "Mangga", "Jeruk"];
+
+// Object
+const siswa = {
+    nama   : "Dun",
+    usia   : 17,
+    jurusan: "RPL"
+};
+
+console.log(typeof teks);    // string
+console.log(typeof angka);   // number
+console.log(buah[0]);        // Apel
+console.log(siswa.nama);     // Dun</code></pre>
+
+      <h2>5. Kondisi (if / else if / else)</h2>
+      <pre><code>const nilai = 85;
+
+if (nilai >= 90) {
+    console.log("Grade: A — Sangat Baik");
+} else if (nilai >= 75) {
+    console.log("Grade: B — Baik");
+} else if (nilai >= 60) {
+    console.log("Grade: C — Cukup");
+} else {
+    console.log("Grade: D — Perlu Perbaikan");
+}</code></pre>
+
+      <h2>6. Perulangan (for & while)</h2>
+      <h3>6.1 For Loop</h3>
+      <pre><code>for (let i = 1; i &lt;= 5; i++) {
+    console.log("Angka ke-" + i + " : " + i);
+}
+
+// For...of (untuk array)
+const siswa = ["Andi", "Budi", "Citra"];
+for (const nama of siswa) {
+    console.log("Nama:", nama);
+}</code></pre>
+
+      <h3>6.2 While Loop</h3>
+      <pre><code>let hitung = 1;
+
+while (hitung &lt;= 5) {
+    console.log("Hitungan:", hitung);
+    hitung++;
+}
+
+console.log("Selesai!");</code></pre>
+
+      <h2>7. Fungsi</h2>
+      <pre><code>// Function declaration
+function sapa(nama) {
+    console.log("Halo, " + nama + "!");
+}
+
+// Function dengan return value
+function hitungLuas(panjang, lebar) {
+    return panjang * lebar;
+}
+
+// Arrow function (cara modern)
+const kali = (a, b) => a * b;
+
+sapa("Dun");
+console.log("Luas:", hitungLuas(10, 5), "cm²");
+console.log("Hasil kali:", kali(4, 3));</code></pre>
+
+      <h2>8. Manipulasi DOM</h2>
+      <p>Kemampuan utama JS di browser: mengubah tampilan HTML secara dinamis.</p>
+      <pre><code>&lt;!-- HTML --&gt;
+&lt;p id="pesan"&gt;Teks awal&lt;/p&gt;
+&lt;button onclick="ubahTeks()"&gt;Klik Saya&lt;/button&gt;
+
+&lt;script&gt;
+  function ubahTeks() {
+      // Ambil elemen berdasarkan id
+      const elemen = document.getElementById("pesan");
+
+      // Ubah isi teks
+      elemen.textContent = "Teks sudah diubah oleh JavaScript!";
+
+      // Ubah warna teks
+      elemen.style.color = "teal";
+  }
+&lt;/script&gt;</code></pre>
+
+      <div class="note">
+        📌 <strong>Ringkasan:</strong> JavaScript adalah bahasa wajib untuk web development. Setelah menguasai dasar ini, lanjut ke manipulasi DOM lebih lanjut, fetch API, dan framework seperti React atau Vue.
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 || Nama Lengkap Kamu || UKK LEVEL II || Rekayasa Perangkat Lunak</p>
+  </footer>
+
+</body>
+</html>

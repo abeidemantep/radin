@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C++ — IT Nusa Educational Institute</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">&#9670;</span>
+        <div>
+          <span class="logo-title">IT Nusa</span>
+          <span class="logo-sub">Educational Institute</span>
+        </div>
+      </div>
+      <p class="header-tagline">Learn. Build. Innovate.</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="python.html">Python</a></li>
+      <li><a href="java.html">Java</a></li>
+      <li><a href="cpp.html" class="active">C++</a></li>
+      <li><a href="javascript.html">JavaScript</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <h1>⚙️ Tutorial C++</h1>
+      <p>
+        C++ adalah bahasa pemrograman sistem yang powerful dengan kontrol penuh terhadap memori.
+        Digunakan di game engine, sistem operasi, embedded system, hingga aplikasi performa tinggi.
+      </p>
+    </section>
+
+    <section class="tutorial">
+
+      <h2>1. Pengertian C++</h2>
+      <p>
+        C++ dikembangkan oleh <strong>Bjarne Stroustrup</strong> pada awal 1980-an sebagai
+        pengembangan dari bahasa C. C++ mendukung paradigma pemrograman prosedural
+        sekaligus berorientasi objek (OOP).
+      </p>
+      <div class="note">
+        💡 C++ dikompilasi langsung menjadi kode mesin, sehingga eksekusinya sangat cepat dibanding bahasa interpreted seperti Python.
+      </div>
+
+      <h2>2. Struktur Program C++</h2>
+      <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Hello, World!" &lt;&lt; endl;
+    return 0;
+}</code></pre>
+      <div class="note">
+        ⚠️ <code>#include &lt;iostream&gt;</code> wajib ada untuk menggunakan <code>cout</code> dan <code>cin</code>. Setiap statement diakhiri tanda titik koma <code>;</code>
+      </div>
+
+      <h2>3. Tipe Data & Variabel</h2>
+      <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    int    usia   = 17;
+    double nilai  = 95.5;
+    char   grade  = 'A';
+    bool   lulus  = true;
+    string nama   = "Budi";
+
+    cout &lt;&lt; "Nama  : " &lt;&lt; nama  &lt;&lt; endl;
+    cout &lt;&lt; "Usia  : " &lt;&lt; usia  &lt;&lt; endl;
+    cout &lt;&lt; "Nilai : " &lt;&lt; nilai &lt;&lt; endl;
+    cout &lt;&lt; "Grade : " &lt;&lt; grade &lt;&lt; endl;
+    cout &lt;&lt; "Lulus : " &lt;&lt; lulus &lt;&lt; endl;
+
+    return 0;
+}</code></pre>
+
+      <h2>4. Input dari Pengguna</h2>
+      <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string nama;
+    int usia;
+
+    cout &lt;&lt; "Masukkan nama : ";
+    getline(cin, nama);
+
+    cout &lt;&lt; "Masukkan usia : ";
+    cin &gt;&gt; usia;
+
+    cout &lt;&lt; "Halo, " &lt;&lt; nama &lt;&lt; "!" &lt;&lt; endl;
+    cout &lt;&lt; "Usia kamu: " &lt;&lt; usia &lt;&lt; " tahun." &lt;&lt; endl;
+
+    return 0;
+}</code></pre>
+
+      <h2>5. Kondisi (if / else if / else)</h2>
+      <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int nilai;
+    cout &lt;&lt; "Masukkan nilai: ";
+    cin &gt;&gt; nilai;
+
+    if (nilai >= 90) {
+        cout &lt;&lt; "Grade: A — Sangat Baik" &lt;&lt; endl;
+    } else if (nilai >= 75) {
+        cout &lt;&lt; "Grade: B — Baik" &lt;&lt; endl;
+    } else if (nilai >= 60) {
+        cout &lt;&lt; "Grade: C — Cukup" &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; "Grade: D — Perlu Perbaikan" &lt;&lt; endl;
+    }
+
+    return 0;
+}</code></pre>
+
+      <h2>6. Perulangan (for & while)</h2>
+      <h3>6.1 For Loop</h3>
+      <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    for (int i = 1; i &lt;= 5; i++) {
+        cout &lt;&lt; "Angka ke-" &lt;&lt; i &lt;&lt; " : " &lt;&lt; i &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+
+      <h3>6.2 While Loop</h3>
+      <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int hitung = 1;
+    while (hitung &lt;= 5) {
+        cout &lt;&lt; "Hitungan: " &lt;&lt; hitung &lt;&lt; endl;
+        hitung++;
+    }
+    cout &lt;&lt; "Selesai!" &lt;&lt; endl;
+    return 0;
+}</code></pre>
+
+      <h2>7. Fungsi</h2>
+      <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+// Fungsi tanpa return value
+void sapa(string nama) {
+    cout &lt;&lt; "Halo, " &lt;&lt; nama &lt;&lt; "!" &lt;&lt; endl;
+}
+
+// Fungsi dengan return value
+int hitungLuas(int panjang, int lebar) {
+    return panjang * lebar;
+}
+
+int main() {
+    sapa("Dun");
+
+    int luas = hitungLuas(10, 5);
+    cout &lt;&lt; "Luas: " &lt;&lt; luas &lt;&lt; " cm²" &lt;&lt; endl;
+
+    return 0;
+}</code></pre>
+
+      <h2>8. Array</h2>
+      <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    string siswa[4] = {"Andi", "Budi", "Citra", "Dun"};
+    int jumlah = 4;
+
+    cout &lt;&lt; "Siswa pertama: " &lt;&lt; siswa[0] &lt;&lt; endl;
+
+    // Iterasi array
+    for (int i = 0; i &lt; jumlah; i++) {
+        cout &lt;&lt; "Nama: " &lt;&lt; siswa[i] &lt;&lt; endl;
+    }
+
+    return 0;
+}</code></pre>
+
+      <div class="note">
+        📌 <strong>Ringkasan:</strong> C++ memberi pemahaman mendalam tentang cara kerja komputer di level rendah. Kuasai pointer dan manajemen memori setelah memahami dasar-dasar di atas.
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 || Nama Lengkap Kamu || UKK LEVEL II || Rekayasa Perangkat Lunak</p>
+  </footer>
+
+</body>
+</html>
